@@ -1,0 +1,25 @@
+# AI Agent Predictive Maintenance - Required Packages
+
+# Core dependencies
+langchain-openai>=0.1.0
+langchain-core>=0.1.0
+c8y-api>=1.0.0
+
+# SMS Alerts (optional)
+twilio>=8.0.0
+
+# Dashboard Backend
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Optional: For environment variable management
+python-dotenv>=1.0.0
+
+# OpenAI (for GPT models)
+openai>=1.0.0
+
+# Standard libraries (usually pre-installed)
+# datetime
+# json
+# statistics
+# threading
